@@ -1,0 +1,15 @@
+{
+  "name": "ssrf-safe-scanner",
+  "version": "1.0.0",
+  "description": "Fetch and grade any public web page without letting the URL reach your private network. Zero dependencies.",
+  "type": "module",
+  "license": "MIT",
+  "engines": { "node": ">=20" },
+  "bin": { "ssrf-safe-scan": "bin/scan.mjs" },
+  "exports": {
+    "./fetch": "./src/safe-fetch.js",
+    "./address": "./src/address.js",
+    "./analyze": "./src/analyze.js"
+  },
+  "scripts": { "test": "node --test" }
+}
