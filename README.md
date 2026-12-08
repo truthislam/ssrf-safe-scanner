@@ -1,5 +1,9 @@
 # ssrf-safe-scanner
 
+[![tests](https://github.com/truthislam/ssrf-safe-scanner/actions/workflows/test.yml/badge.svg)](https://github.com/truthislam/ssrf-safe-scanner/actions/workflows/test.yml)
+
+**Skills shown:** Web security (OWASP SSRF) · DNS rebinding defense · Node.js · attack tests
+
 Fetch and grade any public web page, **without letting the URL reach your private network.**
 
 Zero dependencies. Node 20+. 58 tests.
